@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-assoc-64-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiAssoc6419CheSb",
+  "ontologySha256": "791c7258432569b0193d0aca84b44e6f64c20cadcc5d9aa1b64acdb776297e97",
+  "ontologyMetadataSha256": "af1b542ab812a81a68816cba0625fba16a19e509dd34016d8f94fddbf32236f8",
+  "sdkTreeSha256": "01884a48ddadc63acbfdbb767f011f8567e4035700b62b01784cb8a46e2438a9",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b8ab87fa16fd9514d0c8d92b656174670d7112a02e2065529b4debf1bae9624f"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "8c498831ac072fce6ba4025f3aba17ae652012f3ea3daffa587384d0cc67c3bd"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "36b4702c22b0beef6d4378d1110f36aacab879292baa031544f2091043334946"
+    },
+    {
+      "path": "sdk/ontology/actions/publishSbaRule.ts",
+      "sha256": "3460bfa168d67e05c59cb451c45a49cddf046bb9959dbe7690ac5974464a8411"
+    },
+    {
+      "path": "sdk/ontology/actions/recordComplianceFact.ts",
+      "sha256": "686f82aa81dfb1e8b09db625f743f3089ca9b3effd0b89d4fac464ba8fa32f36"
+    },
+    {
+      "path": "sdk/ontology/actions/registerMemberBank.ts",
+      "sha256": "f2f975095c3591ba31403ca435fc7a828975c2b84c83b3841eb2418a295e5f3a"
+    },
+    {
+      "path": "sdk/ontology/actions/sealAuditLedgerEntry.ts",
+      "sha256": "8c59c95993efa5a710ffe0882e756bb198812946ae74377023c78469e8e05913"
+    },
+    {
+      "path": "sdk/ontology/actions/syncPeerAssociationRules.ts",
+      "sha256": "6998ed7f9531b7e685591c742292ddfd958ead9d0ff17c6eaae577529ec2fdf5"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "b0e25a251424453b44ff5d12df2d6155d963b77e482896827aade860045bf599"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "303a9b728b1863f6fb83161779d596ff290651c1c064872227910b8b6c8a5c27"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "8ff1c8051c03f138f72e4c5407d2a7a1225a0faf7af56d680e9a57d9cda43e2b"
+    },
+    {
+      "path": "sdk/ontology/objects/ComplianceFact.ts",
+      "sha256": "095bf2947820e2da686415dd7656764502b91bff94d97a6de4d9b53db51eeba3"
+    },
+    {
+      "path": "sdk/ontology/objects/IsonamiPeerAssociation.ts",
+      "sha256": "ee9542666f722782caab0d283478750e02e083b50ae2fc7de93d40d939e24e06"
+    },
+    {
+      "path": "sdk/ontology/objects/RuleHarmonizationRecord.ts",
+      "sha256": "8dfba417c12353e434f2bae65cf211f7319949c75863ac01f3ebd5590b7bc4b1"
+    },
+    {
+      "path": "sdk/ontology/objects/SbaMemberBank.ts",
+      "sha256": "11ae023e0660bf7f3cd9c55e96941ed11c87ade35cebda323356c20e2ff751b2"
+    },
+    {
+      "path": "sdk/ontology/objects/SbaRegulatoryRule.ts",
+      "sha256": "2579c05f959bd5512864e8863a4f1855fcad0a95bb3cc402d8bdd063ba8eb152"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
