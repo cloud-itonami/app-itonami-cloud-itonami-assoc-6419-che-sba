@@ -1,22 +1,16 @@
-export {
-  publishSbaRule,
-  recordComplianceFact,
-  registerMemberBank,
-  sealAuditLedgerEntry,
-  syncPeerAssociationRules,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  AuditLedgerEntry,
-  ComplianceFact,
-  IsonamiPeerAssociation,
-  RuleHarmonizationRecord,
-  SbaMemberBank,
-  SbaRegulatoryRule,
+  Assoc6419CheSbaConceptNode,
+  Assoc6419CheSbaCrosswalkEdge,
+  Assoc6419CheSbaReceipt,
+  Assoc6419CheSbaSchemeEntry,
+  RepositoryAnchor,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
